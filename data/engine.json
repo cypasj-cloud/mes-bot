@@ -1,12 +1,9 @@
 {
- "day": "2026-12-08",
+ "day": "2026-12-09",
  "day_pnl": 0.0,
  "day_trades": 0,
  "news_score": 0.0,
  "events": [
-  "[10-28 09:45 ET] 🐒 Treideris: PERKA 1 MES @ 7757.25 (grįžimas)",
-  "[10-28 11:15 ET] ✅ Uždaryta LONG +78.51$ (grįžimas → tikslas)",
-  "[10-30 10:00 ET] 📈 Analitikas: kaina per toli nuo vidurkio (27.88 pt) – turėtų grįžti",
   "[10-30 10:00 ET] 🐒 Treideris: PERKA 1 MES @ 7641.75 (grįžimas)",
   "[10-30 10:15 ET] ❌ Uždaryta LONG -52.49$ (grįžimas → stop-loss)",
   "[11-02 10:15 ET] 📈 Analitikas: kaina per toli nuo vidurkio (38.81 pt) – turėtų grįžti",
@@ -53,7 +50,10 @@
   "[11-25 12:00 ET] ✅ Uždaryta LONG +460.51$ (grįžimas → tikslas)",
   "[11-27 10:30 ET] 📈 Analitikas: kaina per toli nuo vidurkio (38.54 pt) – turėtų grįžti",
   "[11-27 10:30 ET] 🐒 Treideris: PARDUODA 1 MES @ 7282.50 (grįžimas)",
-  "[11-27 10:45 ET] ❌ Uždaryta SHORT -52.49$ (grįžimas → stop-loss)"
+  "[11-27 10:45 ET] ❌ Uždaryta SHORT -52.49$ (grįžimas → stop-loss)",
+  "[12-08 10:30 ET] 📈 Analitikas: kaina per toli nuo vidurkio (32.65 pt) – turėtų grįžti",
+  "[12-08 10:30 ET] 🐒 Treideris: PERKA 1 MES @ 7220.25 (grįžimas)",
+  "[12-08 12:45 ET] ✅ Uždaryta LONG +162.01$ (grįžimas → tikslas)"
  ],
  "orb": {
   "day": null,
@@ -66,5 +66,5 @@
   "day_open": null,
   "ret": null
  },
- "last_bar": "2026-12-08T02:30:00+00:00"
+ "last_bar": "2026-12-08T23:30:00+00:00"
 }
