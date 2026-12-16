@@ -1,19 +1,9 @@
 {
  "day": "2026-12-16",
- "day_pnl": 0.0,
- "day_trades": 0,
+ "day_pnl": 46.27,
+ "day_trades": 2,
  "news_score": 0.0,
  "events": [
-  "[11-05 09:45 ET] 📈 Analitikas: kaina per toli nuo vidurkio (122.00 pt) – turėtų grįžti",
-  "[11-05 09:45 ET] 🐒 Treideris: PERKA 1 MES @ 7594.00 (grįžimas)",
-  "[11-05 10:00 ET] ❌ Uždaryta LONG -52.49$ (grįžimas → stop-loss)",
-  "[11-06 09:30 ET] 📈 Analitikas: kaina per toli nuo vidurkio (33.50 pt) – turėtų grįžti",
-  "[11-06 09:30 ET] 🐒 Treideris: PARDUODA 1 MES @ 7434.00 (grįžimas)",
-  "[11-06 09:45 ET] ❌ Uždaryta SHORT -52.49$ (grįžimas → stop-loss)",
-  "[11-06 09:45 ET] 📈 Analitikas: kaina per toli nuo vidurkio (48.86 pt) – turėtų grįžti",
-  "[11-06 09:45 ET] 🐒 Treideris: PARDUODA 1 MES @ 7451.50 (grįžimas)",
-  "[11-06 10:15 ET] ❌ Uždaryta SHORT -52.49$ (grįžimas → stop-loss)",
-  "[11-09 09:30 ET] 📈 Analitikas: kaina per toli nuo vidurkio (59.85 pt) – turėtų grįžti",
   "[11-09 09:30 ET] 🐒 Treideris: PARDUODA 1 MES @ 7512.25 (grįžimas)",
   "[11-09 09:45 ET] ❌ Uždaryta SHORT -52.49$ (grįžimas → stop-loss)",
   "[11-13 10:00 ET] 📈 Analitikas: kaina per toli nuo vidurkio (95.57 pt) – turėtų grįžti",
@@ -53,7 +43,17 @@
   "[12-15 09:15 ET] 📈 Analitikas: EMA9 kirto žemyn",
   "[12-15 09:15 ET] 🐒 Treideris: PARDUODA 1 MES @ 7086.00 (EMA kryžius)",
   "[12-15 09:45 ET] ✅ Uždaryta SHORT +98.76$ (EMA kryžius → tikslas)",
-  "[12-15 22:15 ET] 📈 Analitikas: EMA9 kirto aukštyn"
+  "[12-15 22:15 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-16 05:45 ET] 📈 Analitikas: EMA9 kirto žemyn",
+  "[12-16 07:30 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-16 08:30 ET] 📈 Analitikas: EMA9 kirto žemyn",
+  "[12-16 08:45 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-16 09:15 ET] 📈 Analitikas: EMA9 kirto žemyn",
+  "[12-16 09:15 ET] 🐒 Treideris: PARDUODA 1 MES @ 6990.50 (EMA kryžius)",
+  "[12-16 09:45 ET] ✅ Uždaryta SHORT +98.76$ (EMA kryžius → tikslas)",
+  "[12-16 12:30 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-16 12:30 ET] 🐒 Treideris: PERKA 1 MES @ 7012.00 (EMA kryžius)",
+  "[12-16 13:00 ET] ❌ Uždaryta LONG -52.49$ (EMA kryžius → stop-loss)"
  ],
  "orb": {
   "day": null,
@@ -66,5 +66,5 @@
   "day_open": null,
   "ret": null
  },
- "last_bar": "2026-12-16T06:00:00+00:00"
+ "last_bar": "2026-12-16T21:15:00+00:00"
 }
