@@ -1,8 +1,8 @@
 {
-  "balance": 10359.052500000003,
+  "balance": 10322.812500000004,
   "position": null,
   "weights": {
     "news": 0.5,
-    "chart": 0.26
+    "chart": 0.23
   }
 }
