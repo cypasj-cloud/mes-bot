@@ -36,8 +36,8 @@
   "[12-23 09:30 ET] 🐒 Treideris: PERKA 1 MES @ 7411.25 (EMA kryžius)",
   "[12-23 09:45 ET] ❌ Uždaryta LONG -52.49$ (EMA kryžius → stop-loss)"
  ],
- "updated_at": "2026-12-25T19:14:24.711815+00:00",
- "market_open": true,
+ "updated_at": "2026-12-25T23:28:14.532930+00:00",
+ "market_open": false,
  "strategy": "EMA 15 min",
  "start_balance": 10000.0,
  "day_open": 7494.25,
