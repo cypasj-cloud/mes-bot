@@ -1,17 +1,9 @@
 {
- "day": "2026-12-24",
+ "day": "2026-12-29",
  "day_pnl": 0.0,
  "day_trades": 0,
  "news_score": 0.0,
  "events": [
-  "[12-08 10:30 ET] 🐒 Treideris: PERKA 1 MES @ 7220.25 (grįžimas)",
-  "[12-08 12:45 ET] ✅ Uždaryta LONG +162.01$ (grįžimas → tikslas)",
-  "[12-13 18:15 ET] 📈 Analitikas: EMA9 kirto aukštyn",
-  "[12-14 11:30 ET] 📈 Analitikas: EMA9 kirto žemyn",
-  "[12-14 11:30 ET] 🐒 Treideris: PARDUODA 1 MES @ 7131.00 (EMA kryžius)",
-  "[12-14 11:45 ET] ✅ Uždaryta SHORT +98.76$ (EMA kryžius → tikslas)",
-  "[12-14 22:00 ET] 📈 Analitikas: EMA9 kirto aukštyn",
-  "[12-15 04:15 ET] 📈 Analitikas: EMA9 kirto žemyn",
   "[12-15 07:30 ET] 📈 Analitikas: EMA9 kirto aukštyn",
   "[12-15 09:15 ET] 📈 Analitikas: EMA9 kirto žemyn",
   "[12-15 09:15 ET] 🐒 Treideris: PARDUODA 1 MES @ 7086.00 (EMA kryžius)",
@@ -53,7 +45,15 @@
   "[12-23 09:30 ET] ❌ Uždaryta SHORT -52.49$ (EMA kryžius → stop-loss)",
   "[12-23 09:30 ET] 📈 Analitikas: EMA9 kirto aukštyn",
   "[12-23 09:30 ET] 🐒 Treideris: PERKA 1 MES @ 7411.25 (EMA kryžius)",
-  "[12-23 09:45 ET] ❌ Uždaryta LONG -52.49$ (EMA kryžius → stop-loss)"
+  "[12-23 09:45 ET] ❌ Uždaryta LONG -52.49$ (EMA kryžius → stop-loss)",
+  "[12-27 19:15 ET] 📈 Analitikas: EMA9 kirto žemyn",
+  "[12-28 09:00 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-28 09:30 ET] 📈 Analitikas: EMA9 kirto žemyn",
+  "[12-28 09:30 ET] 🐒 Treideris: PARDUODA 1 MES @ 7442.25 (EMA kryžius)",
+  "[12-28 09:45 ET] ❌ Uždaryta SHORT -52.49$ (EMA kryžius → stop-loss)",
+  "[12-28 10:00 ET] 📈 Analitikas: EMA9 kirto aukštyn",
+  "[12-28 10:00 ET] 🐒 Treideris: PERKA 1 MES @ 7468.75 (EMA kryžius)",
+  "[12-28 10:30 ET] ❌ Uždaryta LONG -52.49$ (EMA kryžius → stop-loss)"
  ],
  "orb": {
   "day": null,
@@ -66,5 +66,5 @@
   "day_open": null,
   "ret": null
  },
- "last_bar": "2026-12-24T18:00:00+00:00"
+ "last_bar": "2026-12-28T23:00:00+00:00"
 }
